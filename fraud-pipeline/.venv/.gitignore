@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# DATA — never commit anything with real records
+data/
+*.csv
+*.parquet
+*.json
+# secrets
+.env
+*.salt
